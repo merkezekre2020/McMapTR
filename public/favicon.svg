@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="McMapTR">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff6e62" />
+      <stop offset="100%" stop-color="#db1f26" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="18" fill="#1f1b18" />
+  <path d="M32 10c7 0 13 6 13 13 0 10-13 31-13 31S19 33 19 23c0-7 6-13 13-13Z" fill="url(#g)" />
+  <circle cx="32" cy="23" r="5" fill="#fff8ed" />
+</svg>
